@@ -1,4 +1,4 @@
-# Tutorial: Black - Linter para Python
+# Tutorial: Black
 
 ## 1. Introdução
 Black é um formatador de código para Python que aplica regras de estilo automaticamente, garantindo um código mais legível e padronizado.
